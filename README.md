@@ -1,16 +1,18 @@
-## Hi there 👋
+# ⚡ RAVICHANDRAN PADMANABHAN | Hybrid Cloud & IT Infrastructure Architect
 
-<!--
-**compuravi/compuravi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Connecting On-Premise stability with Cloud scalability."
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I am an IT Infrastructure Solution Architect with deep expertise in **AWS**, **Azure**, and **Hybrid Cloud** environments. I build blueprints for enterprise-grade digital transformations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 🛡️ Core Expertise
+- Hybrid Cloud Integration (On-Prem to AWS/Azure)
+- High Availability & Disaster Recovery (DR) Planning
+- Cloud Migration Strategies (Rehost, Replatform, Refactor)
+- Enterprise Security & Governance
+- DevOps, SRE
+
+💬 **Ask me about:** Cloud migrations, hybrid networking, or cost-saving architectural patterns.
+
+🔗 [LinkedIn] | [Personal Website] | [Contact Me]
+
 -->
